@@ -10,5 +10,9 @@ Quem já está com a versão 2.0 ou mais nova recebe o aviso dentro do app (Ajus
 
 | Versão | Novidades |
 |---|---|
-| 2.1 | Botão de verificar atualizações no final dos Ajustes |
+| 2.1 | Atualização automática pelo app (lê o versao.json deste repositório) e botão Verificar atualizações no final dos Ajustes |
 | 2.0 | Andamento do grupo por semana e mês, configurações do dono do grupo, widget de água, descanso com contagem na notificação, cardio com minutos e km, tema claro e aviso de atualização no app |
+
+---
+
+O app confere o arquivo `versao.json` para saber se tem versão nova. Para lançar uma versão: trocar o `Bobafit.apk` e aumentar o `versao` no `versao.json`.
