@@ -10,4 +10,5 @@ Quem já está com a versão 2.0 ou mais nova recebe o aviso dentro do app (Ajus
 
 | Versão | Novidades |
 |---|---|
+| 2.1 | Botão de verificar atualizações no final dos Ajustes |
 | 2.0 | Andamento do grupo por semana e mês, configurações do dono do grupo, widget de água, descanso com contagem na notificação, cardio com minutos e km, tema claro e aviso de atualização no app |
