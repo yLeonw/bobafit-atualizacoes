@@ -11,6 +11,7 @@ Quem já está com a versão 2.0 ou mais nova recebe o aviso dentro do app (Ajus
 | Versão | Novidades |
 |---|---|
 | 2.1 | Atualização automática pelo app (lê o versao.json deste repositório) e botão Verificar atualizações no final dos Ajustes |
+| 2.2 | Desenhos novos dos exercícios, planos de ganhar massa e aviso de novidades a cada atualização |
 | 2.0 | Andamento do grupo por semana e mês, configurações do dono do grupo, widget de água, descanso com contagem na notificação, cardio com minutos e km, tema claro e aviso de atualização no app |
 
 ---
