@@ -1,1 +1,13 @@
-# bobafit-atualizacoes
+# Bobafit — atualizações
+
+Download da versão mais nova do Bobafit para Android.
+
+**[⬇️ Baixar o Bobafit (Android)](https://github.com/yLeonw/bobafit-atualizacoes/raw/main/Bobafit.apk)**
+
+Depois de baixar, toque no arquivo e em **Instalar**. Se você já tem o Bobafit, ele atualiza por cima e seus dados continuam.
+
+Quem já está com a versão 2.0 ou mais nova recebe o aviso dentro do app (Ajustes → Atualizações).
+
+| Versão | Novidades |
+|---|---|
+| 2.0 | Andamento do grupo por semana e mês, configurações do dono do grupo, widget de água, descanso com contagem na notificação, cardio com minutos e km, tema claro e aviso de atualização no app |
