@@ -10,6 +10,7 @@ Quem já está com a versão 2.0 ou mais nova recebe o aviso dentro do app (Ajus
 
 | Versão | Novidades |
 |---|---|
+| 2.5 | Check-in com localização exata e botão Ver local no grupo, com mapa e atalho para o Google Maps |
 | 2.4 | Desenhos dos exercícios revisados (crucifixo, prancha lateral, roda abdominal, elástico), supino inclinado na máquina, nomes parecidos mostram o desenho certo, planos de ganhar massa e aviso de novidades |
 | 2.2 | Desenhos novos dos exercícios, planos de ganhar massa e aviso de novidades a cada atualização |
 | 2.1 | Atualização automática pelo app (lê o versao.json deste repositório) e botão Verificar atualizações no final dos Ajustes |
