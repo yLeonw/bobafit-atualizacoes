@@ -1,6 +1,6 @@
 {
-  "versao": 19,
-  "nome": "2.5",
+  "versao": 20,
+  "nome": "2.6",
   "link": "https://github.com/yLeonw/bobafit-atualizacoes/raw/main/Bobafit.apk",
-  "novidades": "O check-in agora marca a sua localização, e o grupo mostra o local de cada check-in no mapa."
+  "novidades": "Dias de descanso: escolha em Ajustes os dias em que não treina, e faltar neles não quebra a sequência. Agora também aparece quantos dias você treinou no mês."
 }
