@@ -1,6 +1,6 @@
 {
-  "versao": 21,
-  "nome": "2.7",
+  "versao": 23,
+  "nome": "2.8",
   "link": "https://github.com/yLeonw/bobafit-atualizacoes/raw/main/Bobafit.apk",
-  "novidades": "44 exercícios novos (máquinas, halteres, polia, funcional e abdômen) e desenhos antigos corrigidos, como pec deck, rosca Scott e leg press."
+  "novidades": "IA que gasta menos: cache, troca automática de modelo quando o limite acaba, modo da IA em Ajustes e contador de pedidos do dia."
 }
