@@ -1,6 +1,6 @@
 {
-  "versao": 23,
-  "nome": "2.8",
+  "versao": 25,
+  "nome": "3.1",
   "link": "https://github.com/yLeonw/bobafit-atualizacoes/raw/main/Bobafit.apk",
-  "novidades": "IA que gasta menos: cache, troca automática de modelo quando o limite acaba, modo da IA em Ajustes e contador de pedidos do dia."
+  "novidades": "Agora é o Wayfit! Layout novo em todas as telas, gráficos, treino com IA, ilustrações de alimentos, cadastro com data de nascimento, termos de uso e opção de apagar a conta."
 }
