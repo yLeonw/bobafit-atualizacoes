@@ -15,6 +15,7 @@ Quem já está com a versão 2.0 ou mais nova recebe o aviso dentro do app (Ajus
 | 2.7 | 44 exercícios novos com desenho e passo a passo, e desenhos antigos corrigidos |
 | 2.8 | IA otimizada: cache, troca automática de modelo, modos e contador de pedidos |
 | 3.1 | O app agora se chama Wayfit: layout novo em todas as telas, gráficos, treino com IA, ilustrações de alimentos, cadastro com data de nascimento, termos de uso e apagar conta |
+| 3.1.1 | Constância redesenhada, com dias ativos, treinos, melhor sequência e mapa de 12 semanas com meses e dias da semana |
 | 2.4 | Desenhos dos exercícios revisados (crucifixo, prancha lateral, roda abdominal, elástico), supino inclinado na máquina, nomes parecidos mostram o desenho certo, planos de ganhar massa e aviso de novidades |
 | 2.2 | Desenhos novos dos exercícios, planos de ganhar massa e aviso de novidades a cada atualização |
 | 2.1 | Atualização automática pelo app (lê o versao.json deste repositório) e botão Verificar atualizações no final dos Ajustes |
